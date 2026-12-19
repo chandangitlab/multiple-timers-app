@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#1f1e22" />
+  <title>Multiple Timers App</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="app" aria-labelledby="app-title">
+    <h1 id="app-title">Multiple Timers App</h1>
+
+    <form class="timer-form" id="timer-form" novalidate>
+      <span class="form-label">Set Time :</span>
+      <div class="time-inputs" aria-label="Timer duration">
+        <label class="visually-hidden" for="hours">Hours</label>
+        <input id="hours" name="hours" type="number" inputmode="numeric" min="0" max="99" placeholder="hh" autocomplete="off" />
+        <span class="time-separator">:</span>
+        <label class="visually-hidden" for="minutes">Minutes</label>
+        <input id="minutes" name="minutes" type="number" inputmode="numeric" min="0" max="59" placeholder="mm" autocomplete="off" />
+        <span class="time-separator">:</span>
+        <label class="visually-hidden" for="seconds">Seconds</label>
+        <input id="seconds" name="seconds" type="number" inputmode="numeric" min="0" max="59" placeholder="ss" autocomplete="off" />
+      </div>
+      <button class="button button-primary" type="submit">Set</button>
+    </form>
+
+    <section class="timers-section" aria-labelledby="timers-heading">
+      <h2 id="timers-heading">Current Timers</h2>
+      <p class="empty-state" id="empty-state">You have no timers currently!</p>
+      <div class="timer-list" id="timer-list" aria-live="polite"></div>
+    </section>
+    <p class="form-message" id="form-message" role="status" aria-live="polite"></p>
+  </main>
+</body>
+</html>
